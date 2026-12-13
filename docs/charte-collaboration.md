@@ -76,3 +76,14 @@ Une tâche est considérée comme terminée lorsque :
 Les contributeurs doivent communiquer régulièrement, partager les difficultés rencontrées et proposer des améliorations.
 
 Les erreurs sont considérées comme des occasions d'apprentissage. L'objectif est de favoriser la collaboration, le partage des connaissances et l'amélioration continue.
+## 8. Bonnes pratiques Git
+
+Pour garantir un historique propre et faciliter le travail en équipe, chaque contributeur doit :
+
+- Vérifier sa branche avant toute modification avec `git branch`.
+- Consulter l'état du dépôt avec `git status`.
+- Éviter les commits contenant des modifications sans rapport entre elles.
+- Synchroniser régulièrement son travail avec le dépôt distant.
+- Ne jamais publier de mots de passe, tokens ou informations confidentielles.
+- Vérifier les modifications avant chaque commit avec `git diff`.
+- Utiliser des branches dédiées pour chaque nouvelle fonctionnalité.
